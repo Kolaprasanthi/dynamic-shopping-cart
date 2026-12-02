@@ -3,29 +3,45 @@ body {
   margin: 20px;
   line-height: 1.6;
 }
- 
+
 #product-container {
   display: flex;
   gap: 10px;
   margin-bottom: 20px;
 }
- 
+
 #cart {
   list-style: none;
   padding: 0;
 }
- 
+
 .cart-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 10px;
 }
- 
+
 .cart-item span {
   flex: 1;
 }
- 
+
 .cart-item button {
   margin-left: 10px;
+}
+
+/* Additions for validation and quantity */
+.error {
+  color: #b00020;
+  min-height: 1.6em;
+  margin: 0 0 10px;
+}
+
+.cart-item input[type="number"] {
+  width: 60px;
+  margin-left: 10px;
+}
+
+.cart-item .line-total {
+  text-align: right;
 }
